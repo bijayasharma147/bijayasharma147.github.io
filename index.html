@@ -2,312 +2,395 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bijaya Sharma - Business and Data Analytics Portfolio">
-  <title>Bijaya Sharma | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    :root {
-      --navy: #10233f;
-      --blue: #2563eb;
-      --red: #e34b4b;
-      --light: #f5f7fb;
-      --text: #263449;
-    }
+    <meta name="description" content="Bijaya Sharma - Aspiring Data Professional specializing in Business and Data Analytics.">
+    <meta name="author" content="Bijaya Sharma">
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    <title>Bijaya Sharma | Business & Data Analytics</title>
 
-    html { scroll-behavior: smooth; }
+    <link rel="stylesheet" href="style.css">
 
-    body {
-      font-family: Arial, sans-serif;
-      color: var(--text);
-      background: white;
-      line-height: 1.7;
-    }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    a { text-decoration: none; color: inherit; }
-
-    header {
-      background: white;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      box-shadow: 0 2px 12px #0000000b;
-    }
-
-    .logo { font-size: 22px; font-weight: bold; color: var(--navy); }
-    .logo span { color: var(--red); }
-
-    nav { display: flex; gap: 22px; font-size: 14px; }
-    nav a:hover { color: var(--blue); }
-
-    .hero {
-      min-height: 580px;
-      background: var(--light);
-      display: flex;
-      align-items: center;
-      padding: 80px 10%;
-    }
-
-    .hero-content { max-width: 720px; }
-
-    .tag {
-      color: var(--blue);
-      font-weight: bold;
-      letter-spacing: 2px;
-      font-size: 13px;
-    }
-
-    h1 {
-      font-size: clamp(40px, 7vw, 65px);
-      line-height: 1.15;
-      color: var(--navy);
-      margin: 18px 0;
-    }
-
-    h1 span { color: var(--blue); }
-
-    .hero p { font-size: 18px; max-width: 600px; color: #536176; }
-
-    .btn {
-      display: inline-block;
-      background: var(--blue);
-      color: white;
-      padding: 12px 25px;
-      border-radius: 6px;
-      margin: 25px 10px 0 0;
-      font-weight: bold;
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--navy);
-      border: 1px solid var(--navy);
-    }
-
-    section { padding: 80px 10%; }
-
-    .section-title {
-      color: var(--navy);
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .section-intro {
-      color: #64748b;
-      margin-bottom: 35px;
-    }
-
-    .about { background: white; }
-
-    .skills { background: var(--light); }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 10px;
-      border: 1px solid #e8edf4;
-      transition: transform .2s;
-    }
-
-    .card:hover { transform: translateY(-5px); }
-
-    .card h3 { color: var(--navy); margin-bottom: 10px; }
-
-    .skill-tag {
-      display: inline-block;
-      background: #eaf0ff;
-      color: #2452a2;
-      padding: 6px 12px;
-      border-radius: 20px;
-      margin: 5px 4px 5px 0;
-      font-size: 13px;
-    }
-
-    .projects { background: white; }
-
-    .experience { background: var(--light); }
-
-    .contact {
-      background: var(--navy);
-      color: white;
-      text-align: center;
-    }
-
-    .contact h2 { color: white; }
-    .contact p { color: #d2dced; }
-
-    .contact .btn { background: var(--red); }
-
-    footer {
-      text-align: center;
-      padding: 22px;
-      background: #0b192d;
-      color: #b9c5d5;
-      font-size: 13px;
-    }
-
-    @media(max-width: 650px) {
-      header { padding: 15px 5%; flex-wrap: wrap; gap: 12px; }
-      nav { gap: 12px; flex-wrap: wrap; font-size: 12px; }
-      .hero { padding: 70px 7%; min-height: 500px; }
-      section { padding: 60px 7%; }
-    }
-  </style>
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-  <a href="#" class="logo">BIJAYA<span>.</span></a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
 
-<main>
+            <a href="#home" class="logo">
+                BIJAYA<span>.</span>
+            </a>
 
-  <div class="hero">
-    <div class="hero-content">
-      <div class="tag">WELCOME TO MY PORTFOLIO</div>
-      <h1>Hi, I'm <span>Bijaya Sharma.</span></h1>
-      <p>
-        Business graduate and aspiring Data Analyst,
-        interested in transforming data into meaningful
-        insights and better business decisions.
-      </p>
-      <a href="#projects" class="btn">Explore My Work</a>
-      <a href="#contact" class="btn btn-outline">Contact Me</a>
-    </div>
-  </div>
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
 
-  <section class="about" id="about">
-    <h2 class="section-title">About Me</h2>
-    <p class="section-intro">A little introduction about who I am.</p>
-    <p>
-      I have a background in Business Administration and
-      an interest in data analytics, finance and business
-      problem-solving.
-      <br><br>
-      I am developing practical skills in Excel, SQL,
-      Python and Power BI. My goal is to combine business
-      understanding with analytical thinking to solve
-      real-world problems.
-    </p>
-  </section>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
 
-  <section class="skills" id="skills">
-    <h2 class="section-title">My Skills</h2>
-    <p class="section-intro">Tools and technologies I am learning and using.</p>
+        </nav>
+    </header>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Data Analysis</h3>
-        <span class="skill-tag">Excel</span>
-        <span class="skill-tag">Pivot Tables</span>
-        <span class="skill-tag">Data Cleaning</span>
-      </div>
 
-      <div class="card">
-        <h3>Programming</h3>
-        <span class="skill-tag">Python</span>
-        <span class="skill-tag">Pandas</span>
-        <span class="skill-tag">NumPy</span>
-      </div>
+    <main>
 
-      <div class="card">
-        <h3>Database</h3>
-        <span class="skill-tag">SQL</span>
-        <span class="skill-tag">MySQL</span>
-      </div>
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
 
-      <div class="card">
-        <h3>Visualization</h3>
-        <span class="skill-tag">Power BI</span>
-        <span class="skill-tag">Matplotlib</span>
-        <span class="skill-tag">Tableau</span>
-      </div>
-    </div>
-  </section>
+                <div class="hero-text">
 
-  <section class="projects" id="projects">
-    <h2 class="section-title">My Projects</h2>
-    <p class="section-intro">Practical work and analytical projects.</p>
+                    <span class="eyebrow">
+                        HELLO, WELCOME TO MY PORTFOLIO
+                    </span>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Digital Payment Usage Behavior</h3>
-        <p>
-          An academic research project exploring digital
-          payment usage behavior among BBA students.
-        </p>
-        <p><br><strong>Tools:</strong> Data analysis and statistics</p>
-        <a href="https://github.com/Bijayasharma147"
-           target="_blank" rel="noopener">View GitHub →</a>
-      </div>
+                    <h1>
+                        Hello, I'm <span>Bijaya Sharma.</span>
+                    </h1>
 
-      <div class="card">
-        <h3>Project Coming Soon</h3>
-        <p>
-          More practical projects in business intelligence,
-          data analysis and visualization will be added here.
-        </p>
-      </div>
-    </div>
-  </section>
+                    <h2>
+                        Aspiring Data Professional
+                        <br>
+                        <span>Business & Data Analytics</span>
+                    </h2>
 
-  <section class="experience" id="experience">
-    <h2 class="section-title">Experience & Education</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Bachelor of Business Administration</h3>
-        <p>Tribhuvan University</p>
-        <p>Janapriya Multiple Campus</p>
-      </div>
+                    <p>
+                        I combine business knowledge, analytical thinking,
+                        and programming to transform raw data into meaningful
+                        insights and practical solutions.
+                    </p>
 
-      <div class="card">
-        <h3>Professional Development</h3>
-        <p>
-          Building practical experience in data analytics,
-          business research and analytical tools.
-        </p>
-      </div>
-    </div>
-  </section>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
 
-  <section class="contact" id="contact">
-    <h2 class="section-title">Let's Connect</h2>
-    <p>Interested in collaboration, opportunities or a conversation?</p>
-    <a href="mailto:YOUR_EMAIL@example.com" class="btn">
-      Email Me
-    </a>
-    <a href="https://github.com/Bijayasharma147"
-       class="btn" target="_blank" rel="noopener">
-      GitHub
-    </a>
-  </section>
+                        <a href="#contact" class="btn btn-outline">
+                            Get In Touch
+                        </a>
+                    </div>
 
-</main>
+                    <div class="hero-socials">
+                        <a href="https://github.com/bijayasharma147"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
 
-<footer>
-  © 2026 Bijaya Sharma. All rights reserved.
-</footer>
+                        <a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a/"
+                           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img
+                            src="assets/profile.jpg"
+                            alt="Professional portrait of Bijaya Sharma"
+                        >
+                    </div>
+
+                    <div class="image-decoration"></div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section about" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">GET TO KNOW ME</span>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div>
+                        <h3>Business meets Data.</h3>
+
+                        <p>
+                            I am a BBA student interested in the intersection
+                            of business, technology, and data analytics.
+                        </p>
+
+                        <p>
+                            My goal is to develop the ability to understand
+                            business problems, analyze information, and
+                            communicate insights that support better decisions.
+                        </p>
+
+                        <p>
+                            I am continuously learning and building practical
+                            projects to strengthen my analytical and technical
+                            capabilities.
+                        </p>
+                    </div>
+
+                    <div class="about-card">
+                        <h3>My Interests</h3>
+                        <ul>
+                            <li>Data Science</li>
+                            <li>Business Analytics</li>
+                            <li>Financial Analytics</li>
+                            <li>Problem Solving</li>
+                            <li>Technology & Innovation</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills" id="skills">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHAT I WORK WITH</span>
+                    <h2>Technical <span>Skills</span></h2>
+                    <p>
+                        Tools and technologies I am learning and using
+                        to solve analytical problems.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">Py</div>
+                        <h3>Python</h3>
+                        <p>Data analysis, Pandas, NumPy and visualization.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">SQL</div>
+                        <h3>SQL</h3>
+                        <p>Data querying, filtering, grouping and analysis.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">X</div>
+                        <h3>Microsoft Excel</h3>
+                        <p>Data cleaning, PivotTables and analytical reporting.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">BI</div>
+                        <h3>Power BI</h3>
+                        <p>Data visualization and interactive dashboards.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects" id="projects">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">MY PRACTICAL WORK</span>
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>
+                        Practical applications of business knowledge
+                        and analytical skills.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <span class="project-category">Research & Analytics</span>
+
+                        <h3>Digital Payment Usage Behavior</h3>
+
+                        <p>
+                            An academic research project examining digital
+                            payment preferences, usage patterns, and factors
+                            influencing payment behavior among BBA students.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Excel</span>
+                            <span>Research</span>
+                            <span>Data Analysis</span>
+                        </div>
+
+                        <a href="https://github.com/bijayasharma147"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub →
+                        </a>
+                    </article>
+
+
+                    <article class="project-card">
+                        <span class="project-category">Data Analysis</span>
+
+                        <h3>Data Analysis Projects</h3>
+
+                        <p>
+                            A collection of practical exercises and projects
+                            focused on data cleaning, exploration,
+                            visualization, and extracting insights.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>SQL</span>
+                        </div>
+
+                        <a href="https://github.com/bijayasharma147"
+                           target="_blank" rel="noopener noreferrer">
+                            View on GitHub →
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="section experience" id="experience">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">MY JOURNEY</span>
+                    <h2>Professional <span>Experience</span></h2>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="timeline-label">Internship</span>
+
+                    <h3>Corporate Internship</h3>
+
+                    <p>
+                        Gaining practical exposure to a professional
+                        working environment, organizational processes,
+                        and workplace communication.
+                    </p>
+
+                    <p class="muted">
+                        Organization name and dates to be added.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+        <section class="section education" id="education">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">ACADEMIC BACKGROUND</span>
+                    <h2>My <span>Education</span></h2>
+                </div>
+
+                <div class="education-card">
+
+                    <span class="education-year">Bachelor's Degree</span>
+
+                    <h3>Bachelor of Business Administration (BBA)</h3>
+
+                    <p>
+                        Janapriya Multiple Campus
+                    </p>
+
+                    <p class="muted">
+                        Tribhuvan University, Nepal
+                    </p>
+
+                    <p>
+                        Academic interests include finance, statistics,
+                        business mathematics, economics, and analytical
+                        decision-making.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">LET'S CONNECT</span>
+                    <h2>Get In <span>Touch</span></h2>
+
+                    <p>
+                        Interested in data, business, analytics,
+                        or meaningful collaboration?
+                        Feel free to connect.
+                    </p>
+                </div>
+
+                <div class="contact-links">
+
+                    <a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a/"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn →
+                    </a>
+
+                    <a href="https://github.com/bijayasharma147"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub →
+                    </a>
+
+                    <!-- Replace with your actual email -->
+                    <a href="mailto:YOUR_EMAIL@example.com">
+                        Email →
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <a href="#home" class="logo">
+                BIJAYA<span>.</span>
+            </a>
+
+            <p>
+                © <span id="year"></span> Bijaya Sharma.
+                All rights reserved.
+            </p>
+
+            <a href="#home" class="back-top">Back to top ↑</a>
+
+        </div>
+    </footer>
 
 </body>
 </html>
