@@ -1,281 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bijaya Sharma's personal portfolio — business, data analytics, technology and digital marketing.">
-  <meta name="theme-color" content="#0e1014">
-  <title>Bijaya Sharma | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Bijaya Sharma</title>
+<meta name="description" content="Portfolio of Bijaya Sharma, an aspiring business and data analytics professional combining business, finance and data analytics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1F3A'/%3E%3Ctext x='16' y='22' font-size='17' font-weight='700' text-anchor='middle' fill='%23fff' font-family='Arial'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="progress" id="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">B</span>Bijaya Sharma</a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+<nav id="nav" class="nav"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="certificates.html">Certificates</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<main id="main">
 
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">Bijaya<span>.</span></a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
-        <a href="#projects">Projects</a><a href="#experience">Experience</a>
-        <a href="#education">Education</a><a href="#certifications">Certificates</a><a href="#contact" class="nav-contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="blob b1"></div><div class="blob b2"></div><div class="grid-bg"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="pill"><span class="note-dot"></span> Open to internships &amp; learning opportunities</p>
-          <h1>Hi, I'm <span class="grad">Bijaya Sharma</span></h1>
-          <h2 class="typing-line">I turn <span id="typed" class="typed"></span><span class="cursor">|</span></h2>
-          <p class="lead">BBA student combining business knowledge, data analytics and technology to understand problems and build practical solutions.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore my work <span>→</span></a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          </div>
-          <div class="social-shortcuts">
-            <a href="https://github.com/bijayasharma147" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="photo-ring">
-            <img src="assets/photo.jpg" alt="Bijaya Sharma" onerror="this.style.display='none'">
-            <span class="initials">BS</span>
-          </div>
-
-          <div class="float-card fc-chart">
-            <div class="fc-head"><span>Business Insights</span><i></i></div>
-            <svg viewBox="0 0 220 90" class="line-chart" aria-hidden="true">
-              <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b" stop-opacity=".45"/><stop offset="1" stop-color="#ff6b6b" stop-opacity="0"/></linearGradient></defs>
-              <path d="M0 70 L30 58 L60 64 L90 40 L120 46 L150 24 L185 30 L220 8 L220 90 L0 90Z" fill="url(#lg)"/>
-              <path class="draw" d="M0 70 L30 58 L60 64 L90 40 L120 46 L150 24 L185 30 L220 8" fill="none" stroke="#ff6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-
-          <div class="float-card fc-bars">
-            <div class="bars" aria-hidden="true"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:85%"></i><i style="--h:70%"></i></div>
-            <small>Analytics</small>
-          </div>
-
-          <div class="float-card fc-chip"><span class="chip-dot"></span> Learning · Building · Improving</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TOOLS MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Excel</span><span>SQL</span><span>Python</span><span>Pandas</span><span>Power BI</span><span>Tableau</span><span>Meta Ads</span><span>Google Ads</span><span>SEO</span><span>Accounting</span><span>VAT</span><span>Research</span>
-        <span>Excel</span><span>SQL</span><span>Python</span><span>Pandas</span><span>Power BI</span><span>Tableau</span><span>Meta Ads</span><span>Google Ads</span><span>SEO</span><span>Accounting</span><span>VAT</span><span>Research</span>
-      </div>
-    </div>
-
-    <!-- STATS -->
-    <section class="stats">
-      <div class="container stat-grid">
-        <div class="stat reveal"><b data-count="63">0</b><span>Survey respondents in my research</span></div>
-        <div class="stat reveal"><b data-count="2">0</b><span>Completed certificates</span></div>
-        <div class="stat reveal"><b data-count="4">0</b><span>Skill areas developing</span></div>
-        <div class="stat reveal"><b>BBA</b><span>Tribhuvan University</span></div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-art reveal">
-          <svg viewBox="0 0 320 320" aria-hidden="true">
-            <defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
-            <circle cx="160" cy="160" r="140" fill="none" stroke="url(#ag)" stroke-width="2" stroke-dasharray="4 10"/>
-            <circle cx="160" cy="160" r="100" fill="none" stroke="#2a2d36" stroke-width="2"/>
-            <circle cx="160" cy="160" r="56" fill="url(#ag)" opacity=".15"/>
-            <g class="orbit o1"><circle cx="160" cy="20" r="14" fill="#ff6b6b"/><text x="160" y="25" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">₹</text></g>
-            <g class="orbit o2"><circle cx="160" cy="60" r="12" fill="#7c3aed"/><text x="160" y="65" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">%</text></g>
-            <g class="orbit o3"><circle cx="160" cy="104" r="10" fill="#22c55e"/></g>
-            <text x="160" y="172" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="40" fill="currentColor">B+D</text>
-          </svg>
-        </div>
-        <div class="reveal">
-          <p class="eyebrow">A LITTLE ABOUT ME</p>
-          <h2 class="section-title">Business thinking meets <span class="grad">data curiosity.</span></h2>
-          <p class="section-intro">I am pursuing a Bachelor of Business Administration (BBA) and developing skills across data analytics, data science, digital marketing, accounting and finance. I enjoy learning how information can support better decisions and solve real-world business problems.</p>
-          <div class="fact-grid">
-            <div class="fact"><strong>BBA</strong><span>Academic background</span></div>
-            <div class="fact"><strong>Data</strong><span>Growing focus</span></div>
-            <div class="fact"><strong>Business</strong><span>Practical lens</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section soft-section" id="skills">
-      <div class="container">
-        <p class="eyebrow">WHAT I'M LEARNING AND USING</p>
-        <h2 class="section-title">Skills &amp; <span class="grad">areas of knowledge</span></h2>
-        <p class="section-intro">A snapshot of the tools and subject areas I am developing. This describes areas of learning and experience, not a claim of expertise in every tool.</p>
-        <div class="skill-grid">
-          <article class="skill-card reveal">
-            <div class="icon i1"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-            <h3>Data Analytics &amp; Data Science</h3>
-            <div class="chips"><span>Excel</span><span>SQL</span><span>Python</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Tableau</span><span>Power BI</span></div>
-            <ul><li>Data cleaning and preparation</li><li>Exploratory analysis</li><li>Visualization and reporting</li><li>Dashboards and analytical thinking</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <div class="icon i2"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></div>
-            <h3>Digital Marketing</h3>
-            <div class="chips"><span>Meta Ads</span><span>Facebook</span><span>Instagram</span><span>Google Ads</span><span>Lead Generation</span></div>
-            <ul><li>Social media advertising</li><li>Campaign and audience concepts</li><li>Lead generation</li><li>SEO · GEO · AEO</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <div class="icon i3"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h4M7 17h2"/></svg></div>
-            <h3>Accounting &amp; Finance</h3>
-            <div class="chips"><span>Accounting</span><span>Bookkeeping</span><span>Taxation</span><span>VAT</span><span>Financial concepts</span></div>
-            <ul><li>Accounting fundamentals</li><li>Financial statements and reporting</li><li>Tax and VAT concepts</li><li>Business finance</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <div class="icon i4"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <h3>Business &amp; Professional</h3>
-            <div class="chips"><span>Business research</span><span>Problem-solving</span><span>Analytical thinking</span></div>
-            <ul><li>Business understanding</li><li>Research and interpretation</li><li>Communication</li><li>Data-informed decision-making</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2 class="section-title">Projects &amp; <span class="grad">research</span></h2>
-        <div class="project-card reveal">
-          <div class="project-visual">
-            <svg viewBox="0 0 200 200" aria-hidden="true">
-              <circle cx="100" cy="100" r="70" fill="none" stroke="#2a2d36" stroke-width="22"/>
-              <circle class="donut" cx="100" cy="100" r="70" fill="none" stroke="#ff6b6b" stroke-width="22" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="440" transform="rotate(-90 100 100)"/>
-              <circle class="donut d2" cx="100" cy="100" r="70" fill="none" stroke="#7c3aed" stroke-width="22" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="440" transform="rotate(100 100 100)"/>
-              <text x="100" y="108" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="34" fill="#fff">63</text>
-              <text x="100" y="128" text-anchor="middle" font-size="11" fill="#aaa">respondents</text>
-            </svg>
-            <small>Illustrative graphic</small>
-          </div>
-          <div>
-            <div class="project-number">PROJECT 01 · RESEARCH</div>
-            <h3>Digital Payment Usage Behavior among BBA Students of JMC</h3>
-            <p>A student research project exploring digital payment usage, preferred payment methods and factors influencing payment choices among BBA students at Janapriya Multiple Campus.</p>
-            <div class="tag-row"><span>Business Research</span><span>Data Collection</span><span>Descriptive Analysis</span></div>
-            <p class="project-note">Add your report, questionnaire, charts or GitHub repository link here when ready.</p>
-          </div>
-        </div>
-        <p class="muted small-gap">More projects will be added as they are completed and published.</p>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section soft-section" id="experience">
-      <div class="container narrow">
-        <p class="eyebrow">PROFESSIONAL JOURNEY</p>
-        <h2 class="section-title"><span class="grad">Experience</span></h2>
-        <div class="timeline">
-          <div class="timeline-item reveal">
-            <span class="timeline-mark"></span>
-            <div class="tl-card">
-              <h3>Internship Experience</h3>
-              <p class="muted">Corporate internship</p>
-              <p>Gaining exposure to a professional workplace and learning how organizations operate.</p>
-              <p class="edit-note">Before publishing, add the organization name, role/title, location, dates and 2–4 specific responsibilities or achievements.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="section" id="education">
-      <div class="container narrow">
-        <p class="eyebrow">ACADEMIC BACKGROUND</p>
-        <h2 class="section-title"><span class="grad">Education</span></h2>
-        <div class="education-card reveal">
-          <div class="cap"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
-          <div>
-            <span class="education-label">UNDERGRADUATE</span>
-            <h3>Bachelor of Business Administration (BBA)</h3>
-            <p>Janapriya Multiple Campus (JMC), Simalchaur, Pokhara</p>
-            <p class="muted">Tribhuvan University · Eighth semester context</p>
-            <p class="edit-note">Add your exact admission year, expected/completion year and final CGPA when confirmed.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTIFICATES -->
-    <section class="section soft-section" id="certifications">
-      <div class="container">
-        <p class="eyebrow">CONTINUOUS LEARNING</p>
-        <h2 class="section-title">Certifications &amp; <span class="grad">training</span></h2>
-        <div class="credential-grid">
-          <article class="credential-card reveal">
-            <div class="cred-top c1"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7"/></svg></div>
-            <span class="credential-type">CERTIFICATE OF COMPLETION</span>
-            <h3>Three Month Professional Digital Marketing Course</h3>
-            <p>Sak Digital University (SAKDU)</p>
-            <p class="muted">Completed: 27 September 2025 · Three months</p>
-            <p class="credential-id">Certificate ID: IGDMC3-01246 jmg</p>
-            <a class="text-link" href="assets/certificates.pdf" target="_blank" rel="noreferrer">View original certificate PDF ↗</a>
-          </article>
-          <article class="credential-card reveal">
-            <div class="cred-top c2"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7"/></svg></div>
-            <span class="credential-type">CERTIFICATE OF COMPLETION</span>
-            <h3>Advanced Online Accounting Course</h3>
-            <p>Entrepreneurs Accountants Pvt. Ltd.</p>
-            <p class="muted">6 December 2025 – 6 March 2026</p>
-            <p class="credential-id">Conducted by Entrepreneurs Accounting Blueprint</p>
-            <a class="text-link" href="assets/certificates.pdf#page=2" target="_blank" rel="noreferrer">View original certificate PDF ↗</a>
-          </article>
-          <article class="credential-card reveal">
-            <div class="cred-top c3"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7"/></svg></div>
-            <span class="credential-type">CERTIFICATION — DETAILS TO ADD</span>
-            <h3>Google Data Analytics Professional Certificate</h3>
-            <p>Google</p>
-            <p class="muted">Add completion status, date and credential URL/ID before presenting as completed.</p>
-          </article>
-        </div>
-        <h3 class="subheading">Additional courses</h3>
-        <div class="course-list">
-          <div><strong>Professional Data Analytics Course</strong><span>CodeWithHarry</span></div>
-          <div><strong>Data Science Course</strong><span>CodeWithHarry</span></div>
-          <div><strong>Professional Digital Marketing Course</strong><span>Sak Digital University (SAKDU) · 3 months · also listed above as a certificate</span></div>
-          <div><strong>Professional Accounting Course</strong><span>Provider name/details to confirm; uploaded certificate identifies Entrepreneurs Accountants Pvt. Ltd. and the Advanced Online Accounting Course</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact-section" id="contact">
-      <div class="blob b1"></div>
-      <div class="container narrow contact-inner">
-        <p class="eyebrow">LET'S CONNECT</p>
-        <h2 class="section-title">Have a question or <span class="grad">an opportunity?</span></h2>
-        <p class="section-intro">Feel free to connect with me through GitHub or LinkedIn. Add your professional email address below before publishing.</p>
-        <div class="contact-links">
-          <a href="https://github.com/bijayasharma147" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="mailto:YOUR_EMAIL@example.com" class="primary">Email — update address</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> Bijaya Sharma</span><a href="#home">Back to top ↑</a></div></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="hero"><div class="container hero-grid">
+<div class="hero-text"><p class="hello">Hello, I&rsquo;m</p><h1>Bijaya Sharma</h1><h2>Aspiring Business &amp; Data Analytics Professional</h2>
+<p>BBA student from Pokhara, Nepal, combining business knowledge, financial understanding and data analytics to turn data into clear, useful insight.</p>
+<div class="btn-row"><a class="btn btn-primary" href="projects.html">View My Projects</a><a class="btn btn-outline disabled" href="resume.pdf" id="resume-btn" aria-disabled="true" title="Resume coming soon" download>Download Resume</a><a class="btn btn-ghost" href="contact.html">Contact Me</a></div></div>
+<div class="hero-photo"><img src="assets/profile.jpg" alt="Portrait of Bijaya Sharma" width="420" height="420"></div>
+</div></section>
+<section class="section alt"><div class="container"><div class="split"><div><h2>Professional summary</h2>
+<p>I am building a career at the meeting point of business, finance and data. My work so far includes an academic research project on digital payments and an individual analytics project on Pokhara International Airport, supported by a banking internship and several online certifications.</p></div>
+<div class="pillars"><div class="pillar"><h3>Business</h3><p>Management and research foundations.</p></div><div class="pillar"><h3>Finance</h3><p>Accounting and financial analysis.</p></div><div class="pillar"><h3>Data Analytics</h3><p>Excel, Python, SQL, Power BI.</p></div></div></div></div></section>
+<section class="section"><div class="container"><div class="head-row"><h2>Featured projects</h2><a class="link" href="projects.html">All projects</a></div>
+<div class="grid g2">
+<article class="card"><a href="projects.html#project-1"><img src="assets/project-1.png" alt="Digital payment usage dashboard" loading="lazy"></a><div class="card-body"><span class="tag">Academic Research Project</span><h3>Digital Payment Usage Behavior among BBA Students</h3><p>Survey-based study of 83 respondents using Excel and SPSS.</p><a class="link" href="projects.html#project-1">View details</a></div></article>
+<article class="card"><a href="projects.html#project-2"><img src="assets/project-2.png" alt="Pokhara airport KPI dashboard" loading="lazy"></a><div class="card-body"><span class="tag">Individual Data Analytics Project</span><h3>Pokhara International Airport: Financial &amp; KPI Analysis</h3><p>Financial performance and operational KPI analysis using Excel, Power BI and Python.</p><a class="link" href="projects.html#project-2">View details</a></div></article>
+</div></div></section>
+<section class="section alt"><div class="container split">
+<div><h2>Technical skills</h2><div class="chips"><span>Excel</span><span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>pandas</span><span>SPSS</span><span>Data Visualization</span></div><a class="link" href="skills.html">See all skills</a></div>
+<div><h2>Education</h2><p><strong>Bachelor of Business Administration (BBA)</strong><br>Janapriya Multiple Campus, Tribhuvan University<br>Pokhara, Nepal</p><a class="link" href="education.html">Education details</a></div></div></section>
+<section class="cta"><div class="container"><h2>Let&rsquo;s connect</h2><p>Open to internships, entry-level roles and professional networking.</p><a class="btn btn-primary" href="contact.html">Get in touch</a></div></section>
+</main>
+<footer class="site-footer"><div class="container foot">
+<div><strong>Bijaya Sharma</strong><p>Aspiring Business &amp; Data Analytics Professional<br>Nepal</p></div>
+<ul class="foot-links"><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="certificates.html">Certificates</a></li><li><a href="contact.html">Contact</a></li></ul>
+<ul class="foot-links"><li><a href="mailto:bijayasharma144@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/bijayasharma147" target="_blank" rel="noopener">GitHub</a></li></ul>
+</div><p class="copy container">&copy; <span id="year">2026</span> Bijaya Sharma. All rights reserved.</p></footer>
+<script src="js/script.js"></script>
+</body></html>
