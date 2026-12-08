@@ -10,8 +10,8 @@ bijaya-portfolio/
   CNAME            (bijayasharma147.com.np)
   README.md
   resume.pdf       (your resume - edit facts if needed)
-  css/style.css
-  js/script.js
+  style.css
+  script.js
   assets/
     profile.jpg  project-1.png  project-2.png  internship.jpg   (internship.jpg is a PLACEHOLDER)
     certificates/ google-data-analytics.jpg professional-data-analytics.jpg
@@ -22,7 +22,7 @@ bijaya-portfolio/
 Keep the same filename and format, overwrite the file in `assets/`. Square images work best for `profile.jpg` (shown as a circle).
 
 ## Add certificates
-Overwrite each placeholder in `assets/certificates/` with your real certificate image (JPG, same filename). To add a new one, copy an `<article class="card">` block in `certificates.html` and change the image path, title, issuer and description.
+Overwrite each placeholder in `assets/` with your real certificate image (JPG, same filename). To add a new one, copy an `<article class="card">` block in `certificates.html` and change the image path, title, issuer and description.
 
 ## Update resume.pdf
 Overwrite `resume.pdf` with a newer version (same filename). The Download Resume button on the homepage is already enabled.
@@ -44,3 +44,7 @@ Repository Settings > Pages > Deploy from a branch > `main` / root. Under Custom
 
 ## Maintain
 Edit files, commit, and GitHub Pages republishes automatically. Fonts load from Google Fonts; the site still works with fallback fonts offline. Not included: real certificate images and internship photo.
+
+
+## Flat layout
+This version keeps style.css and script.js at the top level (no css/ or js/ folders). Certificate images are in assets/ (not assets/certificates/).
