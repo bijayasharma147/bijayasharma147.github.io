@@ -9,7 +9,7 @@ bijaya-portfolio/
   experience.html education.html certificates.html contact.html
   CNAME            (bijayasharma147.com.np)
   README.md
-  resume.pdf       (your resume - edit facts if needed)
+  resume.pdf       (PLACEHOLDER - replace)
   css/style.css
   js/script.js
   assets/
@@ -24,8 +24,9 @@ Keep the same filename and format, overwrite the file in `assets/`. Square image
 ## Add certificates
 Overwrite each placeholder in `assets/certificates/` with your real certificate image (JPG, same filename). To add a new one, copy an `<article class="card">` block in `certificates.html` and change the image path, title, issuer and description.
 
-## Update resume.pdf
-Overwrite `resume.pdf` with a newer version (same filename). The Download Resume button on the homepage is already enabled.
+## Add resume.pdf
+1. Replace `resume.pdf` with your real resume (same filename).
+2. In `index.html`, find the Download Resume link (`id="resume-btn"`) and delete `disabled`, `aria-disabled="true"` and `title="Resume coming soon"`.
 
 ## Edit contact information
 Edit `contact.html` and the footer in each HTML page (email, LinkedIn, GitHub, portfolio URL).
@@ -43,4 +44,4 @@ Repository: https://github.com/bijayasharma147/bijayasharma147.github.io
 Repository Settings > Pages > Deploy from a branch > `main` / root. Under Custom domain, enter `bijayasharma147.com.np`. Your DNS must be set up with your domain provider; this project does not change DNS.
 
 ## Maintain
-Edit files, commit, and GitHub Pages republishes automatically. Fonts load from Google Fonts; the site still works with fallback fonts offline. Not included: real certificate images and internship photo.
+Edit files, commit, and GitHub Pages republishes automatically. Fonts load from Google Fonts; the site still works with fallback fonts offline. Not included: real certificate images, resume, internship photo.
