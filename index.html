@@ -2,277 +2,42 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Portfolio of Bijaya Sharma: data analytics, business intelligence and financial analysis.">
-<title>Bijaya Sharma | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Bijaya Sharma</title>
+<meta name="description" content="Portfolio of Bijaya Sharma, aspiring business and data analytics professional combining business, finance and data analytics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1f3a'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='700' fill='%23fff' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
-<style>
-:root{--bg:#070b14;--bg2:#0b1220;--card:rgba(255,255,255,.05);--text:#eef2f8;--muted:#9aa8bd;--a1:#5eead4;--a2:#818cf8;--a3:#f0abfc;--line:rgba(255,255,255,.1);--grad:linear-gradient(120deg,var(--a1),var(--a2) 55%,var(--a3))}
-@media (prefers-color-scheme:light){:root{--bg:#f5f7fb;--bg2:#ffffff;--card:rgba(255,255,255,.75);--text:#101828;--muted:#566275;--a1:#0d9488;--a2:#4f46e5;--a3:#c026d3;--line:rgba(16,24,40,.12)}}
-*{box-sizing:border-box;margin:0}
-[hidden]{display:none!important}
-html{scroll-snap-type:y proximity;scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-h1,h2,h3,.logo,.fab,.chip{font-family:Sora,Inter,system-ui,sans-serif}
-a{color:var(--a1)}
-img{max-width:100%;-webkit-user-drag:none;user-drag:none}
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
-.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35}
-.aurora i:nth-child(1){width:46vmax;height:46vmax;background:var(--a2);top:-14vmax;left:-12vmax}
-.aurora i:nth-child(2){width:38vmax;height:38vmax;background:var(--a1);bottom:-12vmax;right:-10vmax;opacity:.28}
-.aurora i:nth-child(3){width:26vmax;height:26vmax;background:var(--a3);top:40%;left:55%;opacity:.18}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:50}
-
-.top{position:fixed;inset:0 0 auto 0;z-index:30;padding:14px 6vw;padding-top:max(14px,env(safe-area-inset-top));display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 55%,transparent);border-bottom:1px solid var(--line)}
-.logo{font-weight:800;text-decoration:none;color:var(--text);letter-spacing:.02em}
-.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.counter{font:600 13px Sora,sans-serif;color:var(--muted)}
-
-.slide{min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:96px 7vw 110px;position:relative}
-.wrap{max-width:980px;width:100%;margin:0 auto}
-.eyebrow{display:inline-block;font:700 12px Sora,sans-serif;letter-spacing:.2em;color:var(--a1)}
-h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.04;margin:12px 0 18px;font-weight:800}
-h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:clamp(1.8rem,5vw,2.8rem);margin:8px 0 22px;line-height:1.15;font-weight:800}
-.lead{max-width:600px;color:var(--muted);font-size:1.08rem}
-.avatar{width:72px;height:72px;border-radius:22px;background:var(--grad);display:grid;place-items:center;font:800 26px Sora,sans-serif;color:#07101c;margin-bottom:18px;box-shadow:0 12px 40px -8px var(--a2)}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{padding:13px 24px;border-radius:999px;font:700 14px Sora,sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--line)}
-.btn.p{background:var(--grad);color:#07101c;border:0;box-shadow:0 10px 30px -10px var(--a2)}
-.btn.s{background:var(--card);color:var(--text);backdrop-filter:blur(8px)}
-.hint{position:absolute;bottom:92px;left:7vw;color:var(--muted);font-size:13px}
-
-.glass,.card,details{background:var(--card);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.card{padding:22px;transition:transform .25s,border-color .25s}
-.card:hover{transform:translateY(-4px);border-color:var(--a1)}
-.card h3{font-size:1.05rem;margin-bottom:4px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tags span{font-size:13px;padding:5px 13px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:rgba(255,255,255,.03)}
-
-details{margin-bottom:14px;overflow:hidden;transition:border-color .25s}
-details[open]{border-color:var(--a2)}
-summary{list-style:none;cursor:pointer;padding:18px 22px;font:700 1rem Sora,sans-serif;display:flex;justify-content:space-between;align-items:center;gap:14px}
-summary::-webkit-details-marker{display:none}
-summary small{display:block;color:var(--muted);font:500 13px Inter,sans-serif;margin-top:2px}
-summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:20px;color:#07101c;background:var(--grad);transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details .body{padding:4px 22px 22px;color:var(--muted)}
-.protected-image{position:relative;overflow:hidden;border-radius:14px;margin-top:16px;isolation:isolate;cursor:zoom-in;border:1px solid var(--line)}
-.protected-image img{display:block;width:100%;height:auto;-webkit-user-select:none;user-select:none}
-.protected-image::after{content:"© Bijaya Sharma";position:absolute;right:10px;bottom:10px;padding:5px 9px;border-radius:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:600;pointer-events:none}
-.note{font-size:13px;margin-top:10px}
-.copy{margin-top:44px;font-size:13px;color:var(--muted)}
-
-/* Menu button + sheet */
-.fab{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:45;display:flex;align-items:center;gap:10px;padding:14px 22px;border:0;border-radius:999px;background:var(--grad);color:#07101c;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 14px 36px -10px var(--a2)}
-.fab i{display:block;width:16px;height:2px;background:currentColor;box-shadow:0 5px currentColor,0 -5px currentColor;transition:.25s}
-.fab.open i{box-shadow:none;transform:rotate(45deg)}
-.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:42;background:var(--bg2);border-top:1px solid var(--line);border-radius:28px 28px 0 0;padding:26px 6vw calc(96px + env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.sheet.in{transform:none}.scrim.in{opacity:1}
-.sheet h3{font:700 12px Sora,sans-serif;letter-spacing:.2em;color:var(--muted);margin-bottom:16px}
-.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:560px}
-.chip{display:flex;align-items:center;gap:10px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:600;font-size:14px;cursor:pointer;text-align:left}
-.chip small{color:var(--muted);font-size:11px}
-.chip.active{background:var(--grad);color:#07101c;border:0}
-.chip.active small{color:#07101c}
-
-.lightbox{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out}
-.lightbox img{max-height:92vh;border-radius:10px}
-
-.js .slide .wrap{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
-.js .slide.in .wrap{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .slide .wrap{opacity:1;transform:none;transition:none}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="aurora"><i></i><i></i><i></i></div>
-<div class="progress" id="progress"></div>
+<header class="header"><div class="container nav">
+<a href="index.html" class="logo">Bijaya <span>Sharma</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+<nav id="nav" class="links" aria-label="Main"><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="certificates.html">Certificates</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
 
-<header class="top">
-  <a href="#home" class="logo">Bijaya <b>Sharma</b></a>
-  <span class="counter" id="counter">01 / 07</span>
-</header>
-
-<section class="slide" id="home" data-name="Home">
-  <div class="wrap">
-    <div class="avatar">BS</div>
-    <span class="eyebrow">DATA ANALYTICS · BUSINESS INTELLIGENCE · FINANCE</span>
-    <h1>Hi, I'm <span>Bijaya Sharma</span></h1>
-    <p class="lead">I turn raw data into clear dashboards and practical business insight using Excel, Power BI and Python.</p>
-    <div class="btns">
-      <a class="btn p" href="#projects">View projects</a>
-      <a class="btn s" href="#contact">Contact me</a>
-    </div>
-  </div>
-  <div class="hint">Swipe up or tap Menu ↘</div>
-</section>
-
-<section class="slide" id="about" data-name="About">
-  <div class="wrap">
-    <span class="eyebrow">ABOUT</span>
-    <h2>Who <span>I am</span></h2>
-    <p class="lead">Write 2–3 sentences about your background, your studies and what kind of role you are looking for.</p>
-  </div>
-</section>
-
-<section class="slide" id="skills" data-name="Skills">
-  <div class="wrap">
-    <span class="eyebrow">SKILLS</span>
-    <h2>What I <span>work with</span></h2>
-    <div class="grid">
-      <div class="card"><h3>Analysis</h3><div class="tags"><span>Data Cleaning</span><span>Financial Analysis</span><span>KPI Analysis</span></div></div>
-      <div class="card"><h3>Tools</h3><div class="tags"><span>Excel</span><span>Power BI</span><span>Python</span></div></div>
-      <div class="card"><h3>Communication</h3><div class="tags"><span>Data Visualization</span><span>Reporting</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="projects" data-name="Projects">
-  <div class="wrap">
-    <span class="eyebrow">MY WORK</span>
-    <h2>Projects &amp; <span>Case Studies</span></h2>
-    <details open data-group="p">
-      <summary><span>Digital Payment Usage among BBA Students<small>Excel · Power BI · Python</small></span></summary>
-      <div class="body">
-        <p>Research on digital payment usage behavior among BBA students of Janapriya Multiple Campus (83 respondents).</p>
-        <div class="protected-image"><img src="assets/project-1.png" alt="Digital payment usage dashboard" draggable="false" loading="lazy"></div>
-        <p class="note">Data source is labelled "Simulated (n = 83)". A visual demonstration, not actual research findings.</p>
-      </div>
-    </details>
-    <details data-group="p">
-      <summary><span>Pokhara International Airport Analysis<small>Power BI · Financial &amp; operational KPIs</small></span></summary>
-      <div class="body">
-        <p>Financial and operational KPI analysis using CAAN secondary data, FY 2022/23 – FY 2025/26.</p>
-        <div class="protected-image"><img src="assets/project-2.png" alt="Pokhara International Airport dashboard" draggable="false" loading="lazy"></div>
-        <p class="note">Figures marked with an asterisk are approximate and unaudited.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="slide" id="experience" data-name="Experience">
-  <div class="wrap">
-    <span class="eyebrow">EXPERIENCE</span>
-    <h2>Where I've <span>worked</span></h2>
-    <details open data-group="e">
-      <summary><span>Role Title, Organization<small>Month Year – Month Year</small></span></summary>
-      <div class="body">Replace with 2–3 achievements, using numbers where you can.</div>
-    </details>
-    <details data-group="e">
-      <summary><span>Another Role, Organization<small>Month Year – Month Year</small></span></summary>
-      <div class="body">Replace with your own details.</div>
-    </details>
-  </div>
-</section>
-
-<section class="slide" id="certificates" data-name="Certificates">
-  <div class="wrap">
-    <span class="eyebrow">CERTIFICATES</span>
-    <h2>Learning &amp; <span>credentials</span></h2>
-    <details open data-group="c">
-      <summary><span>Certificate name<small>Issuer · Year</small></span></summary>
-      <div class="body">Short note on what you learned. Add a verification link if you have one.</div>
-    </details>
-    <details data-group="c">
-      <summary><span>Another certificate<small>Issuer · Year</small></span></summary>
-      <div class="body">Replace with your own details.</div>
-    </details>
-  </div>
-</section>
-
-<section class="slide" id="contact" data-name="Contact">
-  <div class="wrap">
-    <span class="eyebrow">CONTACT</span>
-    <h2>Let's <span>talk</span></h2>
-    <p class="lead">Email: <a href="mailto:you@example.com">you@example.com</a><br>LinkedIn: <a href="#">your-profile</a></p>
-    <p class="copy">&copy; <span id="year">2026</span> Bijaya Sharma. All rights reserved.<br>Unauthorized reproduction of original content is prohibited.</p>
-  </div>
-</section>
-
-<button class="fab" id="fab" aria-expanded="false" aria-controls="sheet"><i></i>Menu</button>
-<div class="scrim" id="scrim" hidden></div>
-<nav class="sheet" id="sheet" aria-label="Sections" hidden>
-  <h3>JUMP TO</h3>
-  <div class="chips" id="chips"></div>
-</nav>
+<section class="hero"><div class="container hero-grid">
+<div><p class="hello">Hello, I'm</p><h1>Bijaya Sharma</h1><h2 class="role">Aspiring Business &amp; Data Analytics Professional</h2>
+<p class="lead">A BBA student building a foundation in business, finance and data analytics, with hands-on academic and practical projects in Excel, Power BI and Python.</p>
+<div class="btns"><a class="btn red" href="projects.html">View My Projects</a><a class="btn ghost disabled" id="resume" href="resume.pdf" aria-disabled="true">Resume (coming soon)</a><a class="btn navy" href="contact.html">Contact Me</a></div></div>
+<div class="photo"><img src="assets/profile.jpg" alt="Portrait of Bijaya Sharma"></div>
+</div></section>
+<section class="section alt"><div class="container"><div class="sec-head"><span class="eyebrow">SUMMARY</span><h2>Business + Finance + Data Analytics</h2><p>I combine business knowledge, financial understanding and technical skills to turn data into clear, useful insight.</p></div>
+<div class="grid three"><article class="card"><h3>Business</h3><p>Business management and research foundations from my BBA studies.</p></article><article class="card"><h3>Finance</h3><p>Accounting, tax, VAT and financial analysis fundamentals.</p></article><article class="card"><h3>Data Analytics</h3><p>Excel, Python, SQL and Power BI for cleaning, analysing and visualising data.</p></article></div></div></section>
+<section class="section"><div class="container"><div class="sec-head"><span class="eyebrow">FEATURED</span><h2>Featured Projects</h2></div>
+<div class="grid two"><article class="card"><h3>Digital Payment Usage Behavior among BBA Students</h3><p>Academic research project with 83 respondents.</p><a class="more" href="projects.html#project-1">View project &rarr;</a></article><article class="card"><h3>Pokhara International Airport: Financial &amp; Operational KPI Analysis</h3><p>Individual data analytics project covering FY 2022/23 to 2025/26.</p><a class="more" href="projects.html#project-2">View project &rarr;</a></article></div></div></section>
+<section class="section alt"><div class="container grid two"><div><span class="eyebrow">TECHNICAL SKILLS</span><h2>Skills preview</h2><div class="tags"><span>Excel</span><span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Data Visualization</span></div><a class="more" href="skills.html">All skills &rarr;</a></div>
+<div><span class="eyebrow">EDUCATION</span><h2>BBA, Tribhuvan University</h2><p>Janapriya Multiple Campus, Pokhara, Nepal.</p><a class="more" href="education.html">Education &rarr;</a></div></div></section>
+<section class="cta"><div class="container"><h2>Let's connect</h2><p>Open to internships, entry-level opportunities and professional networking.</p><a class="btn red" href="contact.html">Get in Touch</a></div></section>
+</main>
+<footer class="footer"><div class="container foot">
+<div><strong>Bijaya Sharma</strong><p>Aspiring Business &amp; Data Analytics Professional</p></div>
+<div class="flinks"><a href="mailto:bijayasharma144@gmail.com">Email</a><a href="https://www.linkedin.com/in/bijaya-timsina-a0385723a" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/bijayasharma147" target="_blank" rel="noopener">GitHub</a></div>
+<p class="copy">&copy; <span id="year">2026</span> Bijaya Sharma. All rights reserved.</p>
+</div></footer>
 <div class="lightbox" id="lightbox" hidden><img alt=""></div>
-
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var $=function(id){return document.getElementById(id)};
-  var slides=[].slice.call(document.querySelectorAll('.slide'));
-  var fab=$('fab'),sheet=$('sheet'),scrim=$('scrim'),chips=$('chips'),lb=$('lightbox'),lbImg=lb.querySelector('img');
-
-  slides.forEach(function(s,i){
-    var b=document.createElement('button');
-    b.className='chip';b.type='button';
-    b.innerHTML='<small>'+('0'+(i+1)).slice(-2)+'</small>'+s.dataset.name;
-    b.addEventListener('click',function(){close();s.scrollIntoView({behavior:'smooth'})});
-    chips.appendChild(b);
-  });
-  var chipEls=[].slice.call(chips.children);
-
-  function open(){
-    sheet.hidden=false;scrim.hidden=false;
-    requestAnimationFrame(function(){requestAnimationFrame(function(){sheet.classList.add('in');scrim.classList.add('in')})});
-    fab.classList.add('open');fab.setAttribute('aria-expanded','true');
-  }
-  function close(){
-    sheet.classList.remove('in');scrim.classList.remove('in');
-    fab.classList.remove('open');fab.setAttribute('aria-expanded','false');
-    setTimeout(function(){if(!sheet.classList.contains('in')){sheet.hidden=true;scrim.hidden=true}},350);
-  }
-  fab.addEventListener('click',function(){sheet.classList.contains('in')?close():open()});
-  scrim.addEventListener('click',close);
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',close)});
-
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if(e.isIntersecting){
-        e.target.classList.add('in');
-        var i=slides.indexOf(e.target);
-        chipEls.forEach(function(c,n){c.classList.toggle('active',n===i)});
-        $('counter').textContent=('0'+(i+1)).slice(-2)+' / 0'+slides.length;
-      }
-    });
-  },{threshold:0.35});
-  slides.forEach(function(s){io.observe(s)});
-
-  window.addEventListener('scroll',function(){
-    var h=document.documentElement;
-    $('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
-  },{passive:true});
-
-  function current(){var y=window.scrollY+window.innerHeight/2;for(var i=0;i<slides.length;i++){if(y>=slides[i].offsetTop&&y<slides[i].offsetTop+slides[i].offsetHeight)return i}return 0}
-  document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){close();lb.hidden=true;return}
-    var i=current(),t=null;
-    if(e.key==='ArrowDown'||e.key==='PageDown')t=i+1;
-    if(e.key==='ArrowUp'||e.key==='PageUp')t=i-1;
-    if(t!==null&&slides[t]){e.preventDefault();slides[t].scrollIntoView({behavior:'smooth'})}
-  });
-
-  document.querySelectorAll('details[data-group]').forEach(function(d){
-    d.addEventListener('toggle',function(){
-      if(d.open)document.querySelectorAll('details[data-group="'+d.dataset.group+'"]').forEach(function(o){if(o!==d)o.open=false});
-    });
-  });
-
-  document.querySelectorAll('.protected-image').forEach(function(w){
-    w.addEventListener('click',function(){var im=w.querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lb.hidden=false});
-  });
-  lb.addEventListener('click',function(){lb.hidden=true});
-
-  document.addEventListener('contextmenu',function(e){if(e.target.closest('.protected-image,.lightbox,.protected-content'))e.preventDefault()});
-  document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.preventDefault()});
-  document.addEventListener('copy',function(e){var n=window.getSelection().anchorNode;if(n&&n.parentElement&&n.parentElement.closest('.protected-content'))e.preventDefault()});
-
-  $('year').textContent=new Date().getFullYear();
-})();
-</script>
+<script src="js/script.js"></script>
 </body>
 </html>

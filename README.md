@@ -1,50 +1,37 @@
-# Bijaya Sharma - Professional Portfolio
+# Bijaya Sharma: Professional Portfolio
 
-Static portfolio website (HTML5, CSS3, vanilla JavaScript). No build step, Node.js or paid services needed. Compatible with GitHub Pages.
+Static HTML/CSS/JS website for GitHub Pages. No build step, no dependencies.
 
 ## Folder structure
 ```
-bijaya-portfolio/
-  index.html about.html skills.html projects.html
-  experience.html education.html certificates.html contact.html
-  CNAME            (bijayasharma147.com.np)
-  README.md
-  resume.pdf       (your resume - edit facts if needed)
-  style.css
-  script.js
-  assets/
-    profile.jpg  project-1.png  project-2.png  internship.jpg   (internship.jpg is a PLACEHOLDER)
-    certificates/ google-data-analytics.jpg professional-data-analytics.jpg
-                  data-science.jpg digital-marketing.jpg professional-accounting.jpg   (all PLACEHOLDERS)
+index.html about.html skills.html projects.html
+experience.html education.html certificates.html contact.html
+CNAME            (bijayasharma147.com.np)
+css/style.css    js/script.js
+assets/          profile.jpg project-1.png project-2.png internship.jpg
+assets/certificates/  google-data-analytics.jpg professional-data-analytics.jpg
+                      data-science.jpg digital-marketing.jpg professional-accounting.jpg
 ```
 
 ## Replace images
-Keep the same filename and format, overwrite the file in `assets/`. Square images work best for `profile.jpg` (shown as a circle).
+Every image in `assets/` is a labelled placeholder. Replace it with your real file using the **same filename** (keep `.jpg` / `.png`). Use web-size images (about 1200px wide).
 
 ## Add certificates
-Overwrite each placeholder in `assets/` with your real certificate image (JPG, same filename). To add a new one, copy an `<article class="card">` block in `certificates.html` and change the image path, title, issuer and description.
+Replace the five files in `assets/certificates/` with your certificate images. To add a sixth, copy one `<article class="card cert">` block in `certificates.html`.
 
-## Update resume.pdf
-Overwrite `resume.pdf` with a newer version (same filename). The Download Resume button on the homepage is already enabled.
+## Add resume.pdf
+Put your PDF in the main folder named exactly `resume.pdf`. The "Resume (coming soon)" button turns into "Download Resume" automatically once the file exists on the live site.
 
 ## Edit contact information
-Edit `contact.html` and the footer in each HTML page (email, LinkedIn, GitHub, portfolio URL).
-
-## Contact form
-The form is a frontend demo only. It does not send messages. To make it work, connect a service such as Formspree or Netlify Forms.
+Search for `bijayasharma144@gmail.com` and the LinkedIn/GitHub URLs in `contact.html` and the footer (every page). The contact form is a frontend demo: it opens the visitor's email app with the message prefilled and sends nothing by itself.
 
 ## Upload to GitHub
-Repository: https://github.com/bijayasharma147/bijayasharma147.github.io
-1. Unzip the package.
-2. Open the repository, click Add file > Upload files.
-3. Drag in the CONTENTS of `bijaya-portfolio/` (so `index.html` is at the repository root), then Commit changes.
+1. Open https://github.com/bijayasharma147/bijayasharma147.github.io
+2. Unzip the package on your computer. Upload the **contents** of `bijaya-portfolio` (not the folder itself) with **Add file → Upload files**. Drag the `css`, `js` and `assets` folders so the structure is kept.
+3. Commit changes.
 
 ## Publish with GitHub Pages
-Repository Settings > Pages > Deploy from a branch > `main` / root. Under Custom domain, enter `bijayasharma147.com.np`. Your DNS must be set up with your domain provider; this project does not change DNS.
+Settings → Pages → Deploy from a branch → `main` / root. Keep the `CNAME` file. DNS is not changed by this project.
 
 ## Maintain
-Edit files, commit, and GitHub Pages republishes automatically. Fonts load from Google Fonts; the site still works with fallback fonts offline. Not included: real certificate images and internship photo.
-
-
-## Flat layout
-This version keeps style.css and script.js at the top level (no css/ or js/ folders). Certificate images are in assets/ (not assets/certificates/).
+Edit files on GitHub (pencil icon) or locally, commit, and wait 1-2 minutes. Hard refresh if you see old content. Page titles and descriptions are in each file's `<head>`.
